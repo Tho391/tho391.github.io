@@ -1,4 +1,5 @@
 ---
+redirect_from: /android/2022/08/04/Android-Interview-Questions.html
 layout: post
 title:  "Android Interview Questions"
 date:   2022-08-04 19:00:00 +0700

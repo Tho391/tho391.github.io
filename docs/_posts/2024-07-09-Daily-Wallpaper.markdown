@@ -1,4 +1,5 @@
 ---
+redirect_from: /android/2024/07/09/Daily-Wallpaper.html
 layout: post
 title:  "Daily Wallpaper"
 date:   2024-07-09 19:00:00 +0700
