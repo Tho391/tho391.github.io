@@ -1,4 +1,5 @@
 ---
+redirect_from: /android/2025/03/08/Privacy-Policy-Stun-Gun-Simulator.html
 layout: post
 title:  "Privacy Policy - Stun Gun Simulator"
 date:   2025-03-08 17:00:00 +0700

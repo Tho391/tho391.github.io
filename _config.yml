@@ -1,2 +1,9 @@
 theme: jekyll-theme-cayman
-baseurl: /docs/
+title: Nguyen Quang Tho
+description: Mobile engineering notes and projects
+baseurl: ""
+plugins:
+  - jekyll-redirect-from
+exclude:
+  - cv
+  - scripts

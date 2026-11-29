@@ -1,4 +1,5 @@
 ---
+redirect_from: /jekyll/update/2022/08/04/welcome-to-jekyll.html
 layout: post
 title:  "Welcome to Jekyll!"
 date:   2022-08-04 18:04:42 +0700

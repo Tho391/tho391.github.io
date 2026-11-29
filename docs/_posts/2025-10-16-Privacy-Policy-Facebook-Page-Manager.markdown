@@ -1,4 +1,5 @@
 ---
+redirect_from: /facebook/2025/10/16/Privacy-Policy-Facebook-Page-Manager.html
 layout: post
 title: "Privacy Policy - Bật Mode Động Lực"
 date: 2025-10-16 17:00:00 +0700
